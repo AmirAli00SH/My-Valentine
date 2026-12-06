@@ -32,7 +32,7 @@ function handleNoClick() {
     yesButton.style.fontSize = `${currentSize * 1.5}px`;
 
     // Change image
-    mainImg.src = "./img/giphy (3).gif";
+    mainImg.src = "https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2cwaDZyYnhxMmx2Z3N6bW00ZzE2amVwcDc1Z2IzM2Z0aGhsZzh1YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/YXY1xRLgUE9n02YGc4/giphy.gif";
 }
 
 function handleYesClick() {
