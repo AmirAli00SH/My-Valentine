@@ -1,0 +1,35 @@
+# 💗 Will You Be My Valentine?
+
+
+The project features a playful "Yes or No" interaction with changing messages, animated button sizes, and cute GIFs.
+
+## ✨ Features
+
+- 💕 Interactive Yes and No buttons
+- 📝 Different messages every time the No button is clicked
+- 📈 The Yes button grows with every No click
+- 🎞️ GIF and image changes based on user interactions
+- 💌 A separate page for the Yes response
+
+## 🛠️ Built With
+
+- HTML5
+- CSS3
+- JavaScript
+
+## 🚀 Getting Started
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/AmirAli00SH
+   ```
+
+2. Open the project folder.
+
+3. Run `index.html` in your browser.
+
+No additional dependencies or installations are required.
+
+
+gif = https://giphy.com/BugCat_CAPOO
